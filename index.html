@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Yash Yadav — Detection Systems</title>
-<meta name="description" content="Yash Yadav, Physics graduate from IIT Kanpur. Six projects in image detection, voting software, lunar mapping, quantum communication, statistical arbitrage and demand forecasting." />
+<title>Yash Yadav — Software Engineering &amp; Machine Learning</title>
+<meta name="description" content="Yash Yadav, Physics graduate from IIT Kanpur. Explore six projects in software engineering, machine learning, scientific computing, quantum research, quantitative finance and data science." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -55,8 +55,8 @@ a{color:inherit;text-decoration:none}
   display:inline-flex;align-items:center;gap:10px;
 }
 .eyebrow::before{content:"";width:22px;height:1px;background:var(--signal);opacity:.7}
-.section{padding:120px 0;border-top:1px solid var(--border)}
-.section-head{margin-bottom:64px;max-width:720px}
+.section{padding:88px 0;border-top:1px solid var(--border)}
+.section-head{margin-bottom:38px;max-width:720px}
 .section-head h2{
   font-family:var(--font-display);
   font-size:clamp(28px,4vw,44px);
@@ -93,23 +93,23 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 .nav-toggle{display:none;background:none;border:0;color:var(--text);font-family:var(--font-mono);font-size:13px;cursor:pointer}
 
 /* ---------- hero ---------- */
-.hero{position:relative;padding:200px 0 120px;overflow:hidden}
+.hero{position:relative;padding:146px 0 90px;overflow:hidden}
 .hero .wrap{position:relative;z-index:2}
 .hero h1{
   font-family:var(--font-display);
-  font-size:clamp(40px,7vw,82px);
+  font-size:clamp(42px,5.15vw,64px);
   font-weight:600;
   line-height:1.02;
   letter-spacing:-.035em;
   margin:26px 0 0;
-  max-width:16ch;
+  max-width:18ch;text-wrap:balance;
 }
 .hero h1 .hl{color:var(--signal)}
 .hero .lede{
-  margin-top:30px;max-width:600px;font-size:20px;color:var(--muted);line-height:1.6;
+  margin-top:25px;max-width:565px;font-size:18px;color:var(--muted);line-height:1.6;
 }
 .hero .lede b{color:var(--text);font-weight:500}
-.hero-cta{margin-top:42px;display:flex;gap:16px;flex-wrap:wrap;align-items:center}
+.hero-cta{margin-top:30px;display:flex;gap:14px;flex-wrap:wrap;align-items:center}
 .btn{
   font-family:var(--font-mono);font-size:14px;letter-spacing:.02em;
   padding:13px 22px;border-radius:7px;display:inline-flex;align-items:center;gap:9px;
@@ -119,22 +119,6 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px -8px var(--signal-glow)}
 .btn-ghost{border:1px solid var(--border-bright);color:var(--text)}
 .btn-ghost:hover{border-color:var(--signal);color:var(--signal)}
-.hero-meta{margin-top:54px;display:flex;gap:38px;flex-wrap:wrap;font-family:var(--font-mono);font-size:13px;color:var(--faint)}
-.hero-meta span b{color:var(--muted);font-weight:500}
-
-/* signal trace backdrop */
-.signal-field{position:absolute;inset:0;z-index:1;opacity:.9;pointer-events:none}
-.signal-field svg{position:absolute;right:-4%;top:42%;width:62%;height:auto;max-width:760px}
-.trace{fill:none;stroke:var(--signal);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;
-  filter:drop-shadow(0 0 6px var(--signal-glow));
-  stroke-dasharray:2600;stroke-dashoffset:2600;animation:draw 3.2s var(--ease) .3s forwards}
-.threshold{stroke:var(--alarm);stroke-width:1;stroke-dasharray:5 6;opacity:.55}
-.thresh-label{fill:var(--alarm);font-family:var(--font-mono);font-size:11px;letter-spacing:.1em;opacity:.7}
-.detect{fill:var(--signal);opacity:0;animation:appear .5s ease 3s forwards}
-.detect-ring{fill:none;stroke:var(--signal);stroke-width:1.2;transform-origin:center;opacity:0;animation:ring 2.4s ease 3.1s infinite}
-@keyframes draw{to{stroke-dashoffset:0}}
-@keyframes appear{to{opacity:1}}
-@keyframes ring{0%{opacity:.8;r:4}80%,100%{opacity:0;r:22}}
 .grid-bg{position:absolute;inset:0;z-index:0;
   background-image:linear-gradient(var(--border) 1px,transparent 1px),linear-gradient(90deg,var(--border) 1px,transparent 1px);
   background-size:64px 64px;opacity:.18;
@@ -147,12 +131,12 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 .tl-domain:hover,.tl-domain:focus-visible{background:var(--surface-2);outline-offset:-3px}
 .tl-domain .d-label{display:flex;justify-content:space-between;align-items:center;gap:8px}
 .tl-domain .d-label::after{content:"↓";font-size:16px}
-.tl-domain .d-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--signal)}
+.tl-domain .d-label{min-height:3.3em;text-wrap:balance;font-family:var(--font-mono);font-size:11px;letter-spacing:.105em;text-transform:uppercase;color:var(--signal)}
 .tl-domain .d-method{margin-top:10px;font-family:var(--font-display);font-size:20px;color:var(--text);font-weight:500}
 .tl-domain .d-desc{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.5}
 
 /* ---------- projects ---------- */
-.project{padding:84px 0;border-top:1px solid var(--border);display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:start}
+.project{padding:65px 0;border-top:1px solid var(--border);display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:start}
 .project:first-of-type{margin-top:64px}
 .project:last-child{padding-bottom:0}
 .project:target .p-domain{color:var(--signal)}
@@ -187,6 +171,52 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font-family:var(--font-mono);font-size:12.5px}
 .footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
+.intro,.bio{display:grid;grid-template-columns:1.26fr 1fr;align-items:center;gap:48px}
+.intro-copy,.network,.bio>*{min-width:0}
+.network{position:relative;background:radial-gradient(ellipse at 50% 50%,#0e292f80 0,transparent 70%)}
+.network svg{display:block;width:100%;height:auto}
+.wires path{stroke:var(--signal);stroke-width:1.4;fill:none;opacity:.22}
+.network .aura{fill:var(--signal);opacity:.12}
+.network .core{fill:#0a151e;stroke:currentColor;stroke-width:1.4}
+.network .point{fill:currentColor}
+.neurons g{color:var(--signal)}
+.neurons g[data-node^="3-"]{color:var(--alarm)}
+.network figcaption,.network figcaption div{display:flex;align-items:center;justify-content:center;gap:12px}
+.network figcaption{margin-top:12px;font:12px var(--font-mono);color:var(--muted)}
+.network button{font:13px var(--font-mono);color:var(--text);background:transparent;border:1px solid var(--border-bright);border-radius:6px;padding:10px;cursor:pointer;min-width:40px}
+.network button[aria-pressed=true],.network button:hover{border-color:var(--signal);background:var(--signal-glow);color:var(--signal)}
+.network .wires path,.neurons g{transition:opacity .28s}
+.profile{background:var(--bg-2)}
+.bio{align-items:start;gap:9%}
+.bio p,.skills-grid p{margin-top:14px;color:#acb8c8}
+.bio strong{color:var(--text);font-weight:500}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px;margin-top:32px}
+.skills-grid h3{font:500 21px/1.2 var(--font-display)}
+.skills-grid p{margin:8px 0}
+.skills-grid a{font:13px var(--font-mono);color:var(--signal);margin-right:12px;display:inline-block;padding:6px 0}
+.skills-grid a:hover{text-decoration:underline}
+.comparison{padding:17px 20px 20px;background:var(--bg-2);margin-top:24px;border:1px solid var(--border);border-radius:9px}
+.comparison figcaption{font-size:15px;font-weight:500;line-height:1.35;margin-bottom:12px}
+.legend{display:flex;gap:5px 18px;flex-wrap:wrap;font-size:13px;color:#b3bece}
+.legend span:before{content:"";display:inline-block;width:8px;height:8px;background:#8095bd;border-radius:2px;margin-right:7px}
+.legend span+span:before{background:var(--signal)}
+.pair,.diverging{margin-top:12px;display:grid;grid-template-columns:30% 1fr;align-items:center;gap:12px;font-size:14px;line-height:1.35;color:#b3bece}
+.bar{display:grid;grid-template-columns:1fr 58px;align-items:center;gap:4px}
+.bar i,.diverging i{background:#8095bd;display:block;height:7px;border-radius:2px}
+.bar+.bar i,.diverging i{background:var(--signal)}
+.comparison b{font:500 13px/1.6 var(--font-mono);color:var(--text);text-align:right}
+.diverging{grid-template-columns:28% 1fr 45px}
+.diverging div{position:relative;padding:6px 0}
+.diverging i{margin-left:50%}
+.diverging div:after{content:"";height:100%;width:1px;background:var(--faint);position:absolute;top:0;left:50%}
+.negative i{background:var(--alarm);margin-left:auto;margin-right:50%}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;list-style:none;counter-reset:stage}
+.steps li{counter-increment:stage;font-size:14px;line-height:1.35;color:#b3bece}
+.steps li:before{content:"0" counter(stage);font:13px var(--font-mono);color:var(--signal);display:block;border-top:1px solid var(--border-bright);padding:9px 0 4px}
+@keyframes enter{from{opacity:.35;transform:translateY(9px)}to{opacity:1;transform:none}}
+.intro,.section:target>.wrap,.project:target{animation:enter .35s var(--ease)}
+@media(max-width:1020px){.nav-links{gap:20px}.intro{gap:24px}.hero .eyebrow{letter-spacing:.12em}}
+
 /* ---------- responsive ---------- */
 @media(max-width:880px){
   .project{grid-template-columns:1fr;gap:28px}
@@ -195,8 +225,11 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   .p-metrics{flex-direction:row;flex-wrap:wrap;gap:22px}
   .project-index{grid-template-columns:1fr 1fr}
   .project{padding:54px 0}
-  .signal-field{opacity:.22}
-  .hero-meta{gap:12px 26px}
+  .intro,.bio{grid-template-columns:1fr;gap:34px}
+  .hero h1{max-width:22ch}
+  .network{width:min(100%,390px);margin:auto}
+  .hero{padding:115px 0 56px}
+  .section{padding:62px 0}
   .nav-links{display:none}
   .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg-2);border-bottom:1px solid var(--border);padding:8px 32px 20px}
   .nav-links.open a{padding:12px 0;border-bottom:1px solid var(--border)}
@@ -206,18 +239,24 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   body{font-size:16px}
   .wrap{padding:0 22px}
   .section{padding:84px 0}
-  .hero{padding:150px 0 80px}
+  .hero{padding:105px 0 46px}
   .project-index{grid-template-columns:1fr}
-  .tl-domain{padding:18px 20px}
+  .tl-domain{padding:18px 20px}.tl-domain .d-label{min-height:0}
   .hero-cta{gap:10px}
-  .hero-cta .btn{padding:12px 14px;font-size:13px}
-  .signal-field{display:none}
+  .hero-cta .btn{padding:12px 11px;font-size:12px}
+  .skills-grid{grid-template-columns:1fr}
+  .project .steps{grid-template-columns:1fr 1fr}
+  .comparison .pair{grid-template-columns:1fr;gap:4px}
+  .hero .eyebrow{font-size:10px;letter-spacing:.09em}
+  .hero .lede{font-size:17px}
+  .network{max-width:320px}
+  .nav-inner{padding:16px 22px}
   .metric{flex:1 1 115px}
   .section-head{margin-bottom:32px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .trace{stroke-dashoffset:0}.detect{opacity:1}
+
 }
 </style>
 </head>
@@ -228,8 +267,10 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
     <a class="brand" href="#top"><span class="dot"></span><b>Yash Yadav</b></a>
     <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
     <div class="nav-links" id="navLinks">
-      <a href="#top">Profile</a>
+      <a href="#about">About</a>
       <a href="#work">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="Yash-Yadav-Resume.pdf" target="_blank" rel="noopener">Résumé ↗</a>
       <a href="https://github.com/Y-ash-Y" target="_blank" rel="noopener">GitHub ↗</a>
       <a class="nav-cta" href="#contact">Get in touch</a>
     </div>
@@ -238,43 +279,112 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 
 <header class="hero" id="top">
   <div class="grid-bg"></div>
-  <div class="signal-field" aria-hidden="true">
-    <svg viewBox="0 0 760 300" preserveAspectRatio="xMidYMid meet">
-      <line class="threshold" x1="0" y1="120" x2="760" y2="120"></line>
-      <text class="thresh-label" x="6" y="112">THRESHOLD</text>
-      <path class="trace" d="M0,210 L30,205 L48,214 L70,200 L92,212 L116,203 L140,215 L168,205 L196,213 L224,206 L252,214 L280,204 L308,212 L330,208 L352,214 L372,206 L392,150 L404,70 L416,150 L430,206 L452,213 L478,205 L506,214 L534,204 L562,213 L590,206 L618,213 L646,205 L674,213 L702,206 L730,212 L760,207"></path>
-      <circle class="detect-ring" cx="404" cy="70" r="4"></circle>
-      <circle class="detect" cx="404" cy="70" r="4.5"></circle>
-    </svg>
-  </div>
-  <div class="wrap">
-    <span class="eyebrow">AI / ML · Detection Systems · IIT Kanpur</span>
-    <h1>I build detection systems that know <span class="hl">when to raise the alarm.</span></h1>
-    <p class="lede">I’m Yash, a <b>Physics graduate from IIT Kanpur</b>. I’m interested in how a model distinguishes a real signal from noise, whether the signal is a trace of AI generation in a photograph or a change in a quantum channel.</p>
-    <div class="hero-cta">
-      <a class="btn btn-primary" href="#work">Explore six projects ↓</a>
-      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+  <div class="wrap intro">
+    <div class="intro-copy">
+      <span class="eyebrow">Software engineering · Machine learning</span>
+      <h1>I build software and investigate how <span class="hl">intelligent systems behave.</span></h1>
+      <p class="lede">I’m <b>Yash Yadav</b>, a Physics graduate from <b>IIT Kanpur</b>. I’ve built a voting app that runs in a browser and tested how well neural networks spot AI images after a simple edit.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#work">Explore projects ↓</a>
+        <a class="btn btn-ghost" href="Yash-Yadav-Resume.pdf" download>Download résumé ↓</a>
+      </div>
     </div>
-    <div class="hero-meta">
-      <span><b>Focus</b> &nbsp;Computer vision · Statistical modelling</span>
-      <span><b>Tools</b> &nbsp;Python · React · Solidity</span>
-      <span><b>Grad</b> &nbsp;2026</span>
-    </div>
+    <figure class="network" aria-label="Illustrative neural network">
+      <svg viewBox="0 0 462 370" aria-hidden="true" focusable="false">
+        <g class="wires">
+          <path data-edge="1-0-0" d="M36 94 C94 94 108 47 166 47"/>
+          <path data-edge="1-1-0" d="M36 191 C94 191 108 47 166 47"/>
+          <path data-edge="1-2-0" d="M36 288 C94 288 108 47 166 47"/>
+          <path data-edge="1-0-1" d="M36 94 C94 94 108 119 166 119"/>
+          <path data-edge="1-1-1" d="M36 191 C94 191 108 119 166 119"/>
+          <path data-edge="1-2-1" d="M36 288 C94 288 108 119 166 119"/>
+          <path data-edge="1-0-2" d="M36 94 C94 94 108 191 166 191"/>
+          <path data-edge="1-1-2" d="M36 191 C94 191 108 191 166 191"/>
+          <path data-edge="1-2-2" d="M36 288 C94 288 108 191 166 191"/>
+          <path data-edge="1-0-3" d="M36 94 C94 94 108 263 166 263"/>
+          <path data-edge="1-1-3" d="M36 191 C94 191 108 263 166 263"/>
+          <path data-edge="1-2-3" d="M36 288 C94 288 108 263 166 263"/>
+          <path data-edge="1-0-4" d="M36 94 C94 94 108 335 166 335"/>
+          <path data-edge="1-1-4" d="M36 191 C94 191 108 335 166 335"/>
+          <path data-edge="1-2-4" d="M36 288 C94 288 108 335 166 335"/>
+          <path data-edge="2-0-0" d="M166 47 C224 47 238 75 296 75"/>
+          <path data-edge="2-1-0" d="M166 119 C224 119 238 75 296 75"/>
+          <path data-edge="2-2-0" d="M166 191 C224 191 238 75 296 75"/>
+          <path data-edge="2-3-0" d="M166 263 C224 263 238 75 296 75"/>
+          <path data-edge="2-4-0" d="M166 335 C224 335 238 75 296 75"/>
+          <path data-edge="2-0-1" d="M166 47 C224 47 238 152 296 152"/>
+          <path data-edge="2-1-1" d="M166 119 C224 119 238 152 296 152"/>
+          <path data-edge="2-2-1" d="M166 191 C224 191 238 152 296 152"/>
+          <path data-edge="2-3-1" d="M166 263 C224 263 238 152 296 152"/>
+          <path data-edge="2-4-1" d="M166 335 C224 335 238 152 296 152"/>
+          <path data-edge="2-0-2" d="M166 47 C224 47 238 230 296 230"/>
+          <path data-edge="2-1-2" d="M166 119 C224 119 238 230 296 230"/>
+          <path data-edge="2-2-2" d="M166 191 C224 191 238 230 296 230"/>
+          <path data-edge="2-3-2" d="M166 263 C224 263 238 230 296 230"/>
+          <path data-edge="2-4-2" d="M166 335 C224 335 238 230 296 230"/>
+          <path data-edge="2-0-3" d="M166 47 C224 47 238 307 296 307"/>
+          <path data-edge="2-1-3" d="M166 119 C224 119 238 307 296 307"/>
+          <path data-edge="2-2-3" d="M166 191 C224 191 238 307 296 307"/>
+          <path data-edge="2-3-3" d="M166 263 C224 263 238 307 296 307"/>
+          <path data-edge="2-4-3" d="M166 335 C224 335 238 307 296 307"/>
+          <path data-edge="3-0-0" d="M296 75 C354 75 368 143 426 143"/>
+          <path data-edge="3-1-0" d="M296 152 C354 152 368 143 426 143"/>
+          <path data-edge="3-2-0" d="M296 230 C354 230 368 143 426 143"/>
+          <path data-edge="3-3-0" d="M296 307 C354 307 368 143 426 143"/>
+          <path data-edge="3-0-1" d="M296 75 C354 75 368 239 426 239"/>
+          <path data-edge="3-1-1" d="M296 152 C354 152 368 239 426 239"/>
+          <path data-edge="3-2-1" d="M296 230 C354 230 368 239 426 239"/>
+          <path data-edge="3-3-1" d="M296 307 C354 307 368 239 426 239"/></g>
+        <g class="neurons"><g data-node="0-0" transform="translate(36 94)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="0-1" transform="translate(36 191)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="0-2" transform="translate(36 288)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="1-0" transform="translate(166 47)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="1-1" transform="translate(166 119)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="1-2" transform="translate(166 191)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="1-3" transform="translate(166 263)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="1-4" transform="translate(166 335)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="2-0" transform="translate(296 75)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="2-1" transform="translate(296 152)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="2-2" transform="translate(296 230)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="2-3" transform="translate(296 307)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="3-0" transform="translate(426 143)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g>
+          <g data-node="3-1" transform="translate(426 239)"><circle r="15" class="aura"/><circle r="7" class="core"/><circle r="3" class="point"/></g></g>
+      </svg>
+      <figcaption><span>Trace an input</span><div role="group" aria-label="Select a neural network input">
+        <button type="button" aria-pressed="true" aria-label="Trace input one">01</button>
+        <button type="button" aria-pressed="false" aria-label="Trace input two">02</button>
+        <button type="button" aria-pressed="false" aria-label="Trace input three">03</button>
+      </div></figcaption>
+    </figure>
   </div>
 </header>
 
 <main>
+<section class="section profile" id="about" aria-labelledby="about-title">
+  <div class="wrap bio">
+    <div>
+      <h2 class="eyebrow" id="about-title">About me</h2>
+      <p>Physics taught me to ask what a measurement can actually tell us. I carried that question into software and machine learning. When an image detector makes fewer mistakes on real photos, how many more AI images does it miss?</p>
+      <p>I like building experiments around questions like this and making the results easy to check through code, demos and reports.</p>
+    </div>
+    <div id="education">
+      <h2 class="eyebrow">Education</h2>
+      <p><strong>Indian Institute of Technology Kanpur</strong><br>Physics · Class of 2026</p>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="work" aria-labelledby="projects-title">
   <div class="wrap">
     <div class="section-head">
       <span class="eyebrow">Selected work</span>
-      <h2 id="projects-title">Six projects from my time at IIT Kanpur.</h2>
+      <h2 id="projects-title">Six projects from IIT Kanpur.</h2>
     </div>
-    <div class="project-index">
+    <div class="project-index" aria-label="Project shortcuts" role="group">
       <a class="tl-domain" href="#pmsa">
-        <div class="d-label">01 · Computer vision</div>
+        <div class="d-label">01 · Machine learning</div>
         <div class="d-method">PMSA</div>
-        <div class="d-desc">Detecting AI-generated images</div>
+        <div class="d-desc">Testing neural networks on edited images</div>
       </a>
       <a class="tl-domain" href="#votechain">
         <div class="d-label">02 · Software engineering</div>
@@ -282,14 +392,14 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <div class="d-desc">Running an election in a browser</div>
       </a>
       <a class="tl-domain" href="#isro">
-        <div class="d-label">03 · Space science</div>
+        <div class="d-label">03 · Scientific computing</div>
         <div class="d-method">ISRO · Chandrayaan-2</div>
-        <div class="d-desc">Mapping elements on the Moon</div>
+        <div class="d-desc">Mapping lunar elements from X-ray spectra</div>
       </a>
       <a class="tl-domain" href="#bb84">
-        <div class="d-label">04 · Quantum research</div>
+        <div class="d-label">04 · Research</div>
         <div class="d-method">BB84</div>
-        <div class="d-desc">Monitoring a quantum channel</div>
+        <div class="d-desc">Detecting eavesdropping in quantum key exchange</div>
       </a>
       <a class="tl-domain" href="#statarb">
         <div class="d-label">05 · Quantitative finance</div>
@@ -297,15 +407,15 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <div class="d-desc">Testing pairs trading after costs</div>
       </a>
       <a class="tl-domain" href="#business">
-        <div class="d-label">06 · Forecasting</div>
+        <div class="d-label">06 · Data science &amp; business analytics</div>
         <div class="d-method">Business performance</div>
-        <div class="d-desc">Forecasting weekly retail demand</div>
+        <div class="d-desc">Choosing a forecast for holiday sales</div>
       </a>
     </div>
 
     <article class="project" id="pmsa" aria-labelledby="pmsa-title">
       <div class="p-meta">
-        <div class="p-domain">01 · Computer vision</div>
+        <div class="p-domain">01 · Machine learning</div>
         <div class="control-chip"><span class="cc-key">V1 benchmark</span><span class="cc-val">Chameleon</span></div>
         <div class="p-metrics">
           <div class="metric"><div class="m-num">0.911</div><div class="m-lab">Mean ROC AUC across three seeds</div></div>
@@ -314,9 +424,10 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
       </div>
       <div class="p-body">
         <h3 id="pmsa-title">PMSA · AI image detection</h3>
-        <p class="p-thesis">What happens to an image detector when someone <em>resizes a photo or takes a screenshot?</em></p>
-        <p>I combined SigLIP image embeddings with 66 features that measure colour, frequency and noise. The deployed detector caught 64.7% of AI images on Chameleon. A threshold set for 5% false alarms on calibration data flagged 8.3% of real images on this benchmark.</p>
-        <p>In a separate study, I compared two SigLIP 2 models on 28,414 images. Training with edits cut false alarms on a resized JPEG subset from 16.41% to 5.99%. Detection also fell, from 66.93% to 60.68%. The demo still runs V1.</p>
+        <p class="p-thesis">What happens to an image detector when someone <em>resizes a photo or simulates a screen capture?</em></p>
+        <p>I combined image embeddings from a pretrained SigLIP neural network with 66 features that measure colour, frequency and noise. The deployed detector caught 64.7% of AI images on Chameleon. A threshold set for 5% false alarms on calibration data flagged 8.3% of real images on this benchmark.</p>
+        <p>For V2, I compared two SigLIP 2 ensembles on 28,414 images. Training on edited images reduced false alarms on resized JPEGs, but the model also missed more generated images. The live demo still runs V1.</p>
+        <figure class="comparison"><figcaption>V2 on resized JPEGs · matched subset</figcaption><div class="legend"><span>Control</span><span>Training with edits</span></div><div class="pair"><span>AI images detected</span><div><div class="bar"><i aria-hidden="true" style="width:66.930%"></i><b>66.93%</b></div><div class="bar"><i aria-hidden="true" style="width:60.680%"></i><b>60.68%</b></div></div></div><div class="pair"><span>Real images flagged</span><div><div class="bar"><i aria-hidden="true" style="width:16.410%"></i><b>16.41%</b></div><div class="bar"><i aria-hidden="true" style="width:5.990%"></i><b>5.99%</b></div></div></div></figure>
         <div class="tech"><span>Python</span><span>SigLIP</span><span>scikit-learn</span><span>Gradio</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/AI-Detection-" target="_blank" rel="noopener" aria-label="View on GitHub · PMSA">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -339,6 +450,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <p class="p-thesis">Run an election from registration to tally in your browser. <em>No wallet or test funds required.</em></p>
         <p>I built a React interface and Solidity contracts that enforce voter eligibility, lock the candidate list and check election deadlines. In a commit–reveal election, voters submit a commitment first. Only ballots revealed with the matching secret count.</p>
         <p>The sandbox runs the compiled contract in a local Ethereum virtual machine. Switch roles, advance the clock and inspect the tally. Reloading starts a fresh election.</p>
+        <figure class="comparison"><figcaption>How a commit–reveal ballot counts</figcaption><ol class="steps"><li>Register the voter</li><li>Commit a hidden choice</li><li>Reveal and verify</li><li>Count the vote</li></ol></figure>
         <div class="tech"><span>Solidity</span><span>React</span><span>ethers.js</span><span>Hardhat</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/DecentralizedVotingSystem" target="_blank" rel="noopener" aria-label="View on GitHub · VoteChain">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -349,7 +461,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 
     <article class="project" id="isro" aria-labelledby="isro-title">
       <div class="p-meta">
-        <div class="p-domain">03 · Space science</div>
+        <div class="p-domain">03 · Scientific computing</div>
         <div class="control-chip"><span class="cc-key">Team project</span><span class="cc-val">Inter IIT Tech Meet 13.0</span></div>
         <div class="p-metrics">
           <div class="metric"><div class="m-num">5 years</div><div class="m-lab">CLASS X-ray observations</div></div>
@@ -357,10 +469,11 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         </div>
       </div>
       <div class="p-body">
-        <h3 id="isro-title">Mapping the Moon with Chandrayaan-2</h3>
+        <h3 id="isro-title">ISRO · Mapping the Moon with Chandrayaan-2</h3>
         <p class="p-thesis">Can X-ray spectra distinguish the Moon’s <em>volcanic plains from its highlands?</em></p>
         <p>For ISRO’s problem at the Inter IIT Tech Meet, our IIT Kanpur team combined overlapping orbital observations. We estimated background radiation and fitted emission lines to map elemental ratios. Magnesium relative to silicon was generally higher in the plains. Aluminium relative to silicon was higher in the highlands.</p>
         <p>We also explored a finer grid with 1.25 km spacing. The instrument footprint spans 12.5 km on each side, so the detail we could resolve depended on the overlap between passes.</p>
+        <figure class="comparison"><figcaption>From orbital observations to a lunar map</figcaption><ol class="steps"><li>Combine spectra</li><li>Estimate background</li><li>Fit emission lines</li><li>Map element ratios</li></ol></figure>
         <div class="tech"><span>Python</span><span>FITS</span><span>Spectral fitting</span><span>Lunar mapping</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/ISRO_LUNAR_MISSION" target="_blank" rel="noopener" aria-label="View on GitHub · ISRO · Chandrayaan-2">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -371,7 +484,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 
     <article class="project" id="bb84" aria-labelledby="bb84-title">
       <div class="p-meta">
-        <div class="p-domain">04 · Quantum research</div>
+        <div class="p-domain">04 · Research</div>
         <div class="control-chip"><span class="cc-key">Study design</span><span class="cc-val">Simulated BB84 sessions</span></div>
         <div class="p-metrics">
           <div class="metric"><div class="m-num">29,500</div><div class="m-lab">Sessions in the fixed-policy study</div></div>
@@ -383,6 +496,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <p class="p-thesis">Which measurements can distinguish <em>eavesdropping from ordinary channel noise?</em></p>
         <p>I simulated BB84 key exchange and compared statistical tests with a random forest. The monitors saw only information that the communicating parties could disclose publicly.</p>
         <p>Across five seeds, the calibrated bit error rate detected 59.8% of weak intercept–resend cases. In the medium photon-number-splitting simulation, it detected only 5.4%, while the decoy gain ratio caught 29.0%. The methods had slightly different false alarm rates.</p>
+        <figure class="comparison"><figcaption>Detection rate by simulated attack · five-seed mean</figcaption><div class="legend"><span>Calibrated bit error rate</span><span>Decoy gain ratio</span></div><div class="pair"><span>Weak intercept–resend</span><div><div class="bar"><i aria-hidden="true" style="width:59.800%"></i><b>59.8%</b></div><div class="bar"><i aria-hidden="true" style="width:5.000%"></i><b>5.0%</b></div></div></div><div class="pair"><span>Medium photon-number splitting</span><div><div class="bar"><i aria-hidden="true" style="width:5.400%"></i><b>5.4%</b></div><div class="bar"><i aria-hidden="true" style="width:29.000%"></i><b>29.0%</b></div></div></div></figure>
         <div class="tech"><span>Python</span><span>Quantum key distribution</span><span>Statistical testing</span><span>Random forest</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/Quantum_research" target="_blank" rel="noopener" aria-label="View on GitHub · BB84">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -405,6 +519,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <p class="p-thesis">Would a relationship between two prices <em>survive a change in the market?</em></p>
         <p>I rebuilt a pairs-trading backtest so every trade used only information available at that point. All 12 selected stock pairs lost their historical relationship across the 2022 market shift. Rechecking the pairs over time reduced losses but left little evidence of a durable edge.</p>
         <p>In a separate ETF study, the strategy’s Sharpe ratio fell from +0.28 before costs to −0.32 at 10 basis points per leg. Execution costs changed the conclusion.</p>
+        <figure class="comparison"><figcaption>ETF pairs · Sharpe ratio</figcaption><div class="diverging"><span>Before costs</span><div><i style="width:35%"></i></div><b>+0.28</b></div><div class="diverging negative"><span>10 bps per leg</span><div><i style="width:40%"></i></div><b>−0.32</b></div></figure>
         <div class="tech"><span>Python</span><span>statsmodels</span><span>Kalman filtering</span><span>Block bootstrap</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/StatArb" target="_blank" rel="noopener" aria-label="View on GitHub · StatArb">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -414,7 +529,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 
     <article class="project" id="business" aria-labelledby="business-title">
       <div class="p-meta">
-        <div class="p-domain">06 · Forecasting</div>
+        <div class="p-domain">06 · Data science &amp; business analytics</div>
         <div class="control-chip"><span class="cc-key">Validation</span><span class="cc-val">Time-ordered forecasts</span></div>
         <div class="p-metrics">
           <div class="metric"><div class="m-num">143 weeks</div><div class="m-lab">Retail sales history</div></div>
@@ -425,7 +540,8 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
         <h3 id="business-title">Analyzing Business Performance · Retail demand</h3>
         <p class="p-thesis">The best model over 29 weeks <em>underestimated Thanksgiving sales by 30.5%.</em></p>
         <p>I compared store performance, inferred department names from seasonal sales patterns and benchmarked six forecasting methods on anonymised retail data.</p>
-        <p>Prophet had the lowest mean absolute percentage error on the 29-week holdout. In a separate nine-week holiday test, using the same week from the previous year worked better. Its mean absolute percentage error was 7.03%, compared with 16.35% for Prophet.</p>
+        <p>Prophet had the lowest mean absolute percentage error over 29 weeks. For the nine-week holiday period, simply using last year’s sales for the same week worked better. For inventory planning, I’d test the holiday forecast separately before setting stock levels.</p>
+        <figure class="comparison"><figcaption>Mean absolute percentage error · lower is better</figcaption><div class="legend"><span>Prophet</span><span>Same week last year</span></div><div class="pair"><span>29-week holdout</span><div><div class="bar"><i aria-hidden="true" style="width:17.900%"></i><b>3.58%</b></div><div class="bar"><i aria-hidden="true" style="width:25.100%"></i><b>5.02%</b></div></div></div><div class="pair"><span>9-week holiday test</span><div><div class="bar"><i aria-hidden="true" style="width:81.750%"></i><b>16.35%</b></div><div class="bar"><i aria-hidden="true" style="width:35.150%"></i><b>7.03%</b></div></div></div></figure>
         <div class="tech"><span>Python</span><span>Prophet</span><span>SARIMA</span><span>Time series</span></div>
         <div class="p-links">
           <a href="https://github.com/Y-ash-Y/Analyzing-Business-Performance" target="_blank" rel="noopener" aria-label="View on GitHub · Business performance">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
@@ -434,12 +550,23 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
     </article>
   </div>
 </section>
+<section class="section profile" id="skills" aria-labelledby="skills-title">
+  <div class="wrap">
+    <h2 class="eyebrow" id="skills-title">Technical skills</h2>
+    <div class="skills-grid">
+      <div><h3>Machine learning</h3><p>Python, SigLIP, scikit-learn, random forests and model evaluation.</p><a href="#pmsa">PMSA ↑</a> <a href="#bb84">BB84 ↑</a></div>
+      <div><h3>Software engineering</h3><p>React, Solidity, ethers.js, Hardhat and in-browser contract testing.</p><a href="#votechain">VoteChain ↑</a></div>
+      <div><h3>Scientific computing</h3><p>FITS data processing, spectral fitting, numerical simulation and statistical testing.</p><a href="#isro">Chandrayaan-2 ↑</a> <a href="#bb84">BB84 ↑</a></div>
+      <div><h3>Data science &amp; business analytics</h3><p>Time series, walk-forward validation, statsmodels, Prophet and SARIMA.</p><a href="#statarb">StatArb ↑</a> <a href="#business">Retail forecasting ↑</a></div>
+    </div>
+  </div>
+</section>
 </main>
 
 <section class="section contact" id="contact">
   <div class="wrap">
-    <span class="eyebrow" style="justify-content:center">Open to roles &amp; collaboration</span>
-    <h2 style="margin-top:22px">Let's build something that <span class="hl">detects what matters.</span></h2>
+    <span class="eyebrow" style="justify-content:center">Contact</span>
+    <h2 style="margin-top:22px">Let’s <span class="hl">get in touch.</span></h2>
     <p>I’m open to software engineering and machine learning roles. If one of these projects caught your eye, I’d love to hear from you.</p>
     <div class="contact-links">
       <a class="btn btn-primary" href="mailto:yashyadav1301@gmail.com">Email me →</a>
@@ -474,6 +601,40 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   document.addEventListener('keydown',function(e){
     if(e.key==='Escape' && links.classList.contains('open')){setMenu(false);toggle.focus();}
   });
+})();
+
+(function(){
+  // Illustrative weights. The three buttons trace different paths through the diagram.
+  const network=document.querySelector('.network');
+  const inputs=network.querySelectorAll('button');
+  const weights=[
+    [[.9,.1,.15],[.65,.8,.1],[.2,.95,.1],[.8,.2,.85],[.1,.45,.95]],
+    [[.8,.65,.1,.1,.05],[.08,.1,.95,.1,.5],[.05,.1,.05,.85,.1],[.15,.2,.1,.15,.95]],
+    [[.85,.65,.12,.08],[.1,.12,.68,.93]]
+  ];
+  function trace(index){
+    inputs.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===index)));
+    let values=Array.from(inputs,(_,i)=>Number(i===index));
+    function light(layer,level){
+      layer.forEach((value,i)=>{
+        network.querySelector('[data-node="'+level+'-'+i+'"]').style.opacity=.2+.8*value;
+      });
+    }
+    light(values,0);
+    weights.forEach((layer,k)=>{
+      const sums=layer.map((row,i)=>row.reduce((sum,w,j)=>{
+        const contribution=w*values[j];
+        network.querySelector('[data-edge="'+(k+1)+'-'+j+'-'+i+'"]').style.opacity=.08+.9*contribution;
+        return sum+contribution;
+      },0));
+      const peak=Math.max(...sums);
+      values=sums.map(x=>x/peak);
+      light(values,k+1);
+    });
+  }
+  inputs.forEach((button,i)=>button.addEventListener('click',()=>trace(i)));
+  trace(0);
+
 })();
 </script>
 </body>
