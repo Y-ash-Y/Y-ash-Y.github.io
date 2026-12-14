@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Yash Yadav — Detection Systems</title>
-<meta name="description" content="Yash Yadav — AI/ML at IIT Kanpur. Calibrated detection systems with principled false-alarm control, across security, vision, finance, and quantum channels." />
+<meta name="description" content="Yash Yadav, Physics graduate from IIT Kanpur. Six projects in image detection, voting software, lunar mapping, quantum communication, statistical arbitrage and demand forecasting." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -18,7 +18,7 @@
   --border-bright:#28384C;
   --text:#E7ECF3;
   --muted:#8A97A8;
-  --faint:#5B6878;
+  --faint:#8997AA;
   --signal:#46E3C4;
   --signal-deep:#1FB6A0;
   --signal-glow:rgba(70,227,196,0.14);
@@ -30,7 +30,7 @@
   --ease:cubic-bezier(.22,.61,.36,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
 body{
   background:var(--bg);
   color:var(--text);
@@ -141,19 +141,21 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
   mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 0%,transparent 75%);
   -webkit-mask-image:radial-gradient(ellipse 70% 60% at 70% 30%,#000 0%,transparent 75%);}
 
-/* ---------- through-line ---------- */
-.throughline{background:var(--bg-2)}
-.tl-statement{font-family:var(--font-display);font-size:clamp(24px,3.4vw,38px);font-weight:500;line-height:1.32;letter-spacing:-.015em;max-width:900px}
-.tl-statement .hl{color:var(--signal)}
-.tl-domains{margin-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.tl-domain{background:var(--surface);padding:28px 24px}
+/* ---------- project index ---------- */
+.project-index{margin-top:34px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden}
+.tl-domain{background:var(--surface);padding:24px;transition:background .2s}
+.tl-domain:hover,.tl-domain:focus-visible{background:var(--surface-2);outline-offset:-3px}
+.tl-domain .d-label{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tl-domain .d-label::after{content:"↓";font-size:16px}
 .tl-domain .d-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--signal)}
-.tl-domain .d-method{margin-top:14px;font-size:15px;color:var(--text);font-weight:500}
+.tl-domain .d-method{margin-top:10px;font-family:var(--font-display);font-size:20px;color:var(--text);font-weight:500}
 .tl-domain .d-desc{margin-top:6px;font-size:14px;color:var(--muted);line-height:1.5}
 
 /* ---------- projects ---------- */
 .project{padding:84px 0;border-top:1px solid var(--border);display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:start}
-.project:first-of-type{border-top:0;padding-top:0}
+.project:first-of-type{margin-top:64px}
+.project:last-child{padding-bottom:0}
+.project:target .p-domain{color:var(--signal)}
 .p-meta{position:sticky;top:110px}
 .p-domain{font-family:var(--font-mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .control-chip{margin-top:18px;display:inline-flex;flex-direction:column;gap:5px;border:1px solid var(--border-bright);border-radius:9px;padding:12px 14px;background:var(--surface);max-width:240px}
@@ -167,9 +169,7 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 .p-thesis{margin-top:16px;font-size:19px;color:var(--text);line-height:1.5;font-weight:500}
 .p-thesis em{color:var(--signal);font-style:normal}
 .p-body p{margin-top:18px;color:var(--muted);max-width:62ch}
-.p-body p .em{color:var(--text);font-weight:500}
-.honest{margin-top:20px;border-left:2px solid var(--alarm);background:rgba(255,132,103,.05);padding:14px 18px;border-radius:0 8px 8px 0;font-size:15px;color:var(--muted)}
-.honest b{color:var(--alarm);font-weight:600;font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:6px}
+.p-body .p-thesis{color:var(--text)}
 .tech{margin-top:26px;display:flex;flex-wrap:wrap;gap:8px}
 .tech span{font-family:var(--font-mono);font-size:12px;color:var(--muted);border:1px solid var(--border);border-radius:5px;padding:5px 10px}
 .p-links{margin-top:24px;display:flex;gap:20px;flex-wrap:wrap}
@@ -177,27 +177,6 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 .p-links a:hover{border-bottom-color:var(--signal)}
 .p-links a .arr{transition:transform .2s var(--ease)}
 .p-links a:hover .arr{transform:translate(2px,-2px)}
-
-/* ---------- research / smaller ---------- */
-.research{background:var(--bg-2)}
-.rc-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
-.rc{border:1px solid var(--border);border-radius:14px;padding:32px;background:var(--surface);transition:border-color .3s,transform .3s var(--ease)}
-.rc:hover{border-color:var(--border-bright);transform:translateY(-3px)}
-.rc-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.rc-tag{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.rc-status{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;color:var(--alarm);border:1px solid rgba(255,132,103,.35);padding:3px 9px;border-radius:20px}
-.rc-status.done{color:var(--signal);border-color:rgba(70,227,196,.35)}
-.rc h3{font-family:var(--font-display);font-size:22px;font-weight:600;margin-top:18px;letter-spacing:-.01em;line-height:1.18}
-.rc p{color:var(--muted);margin-top:12px;font-size:15.5px}
-.rc .tech{margin-top:20px}
-
-/* ---------- toolkit ---------- */
-.toolkit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:12px;overflow:hidden}
-.tk{background:var(--surface);padding:28px 26px}
-.tk h4{font-family:var(--font-mono);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal);margin-bottom:16px}
-.tk ul{list-style:none}
-.tk li{color:var(--muted);font-size:15px;padding:5px 0;border-bottom:1px solid var(--border)}
-.tk li:last-child{border-bottom:0}
 
 /* ---------- contact ---------- */
 .contact{text-align:center;border-top:1px solid var(--border)}
@@ -208,19 +187,16 @@ nav.scrolled{border-bottom-color:var(--border);background:rgba(10,14,20,.86)}
 footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font-family:var(--font-mono);font-size:12.5px}
 .footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
 
-/* ---------- reveal ---------- */
-.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.reveal.in{opacity:1;transform:none}
-
 /* ---------- responsive ---------- */
 @media(max-width:880px){
   .project{grid-template-columns:1fr;gap:28px}
   .p-meta{position:static}
   .control-chip{max-width:none}
   .p-metrics{flex-direction:row;flex-wrap:wrap;gap:22px}
-  .tl-domains{grid-template-columns:1fr 1fr}
-  .rc-grid{grid-template-columns:1fr}
-  .toolkit-grid{grid-template-columns:1fr}
+  .project-index{grid-template-columns:1fr 1fr}
+  .project{padding:54px 0}
+  .signal-field{opacity:.22}
+  .hero-meta{gap:12px 26px}
   .nav-links{display:none}
   .nav-links.open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg-2);border-bottom:1px solid var(--border);padding:8px 32px 20px}
   .nav-links.open a{padding:12px 0;border-bottom:1px solid var(--border)}
@@ -231,12 +207,17 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   .wrap{padding:0 22px}
   .section{padding:84px 0}
   .hero{padding:150px 0 80px}
-  .tl-domains{grid-template-columns:1fr}
-  .signal-field{opacity:.5}
+  .project-index{grid-template-columns:1fr}
+  .tl-domain{padding:18px 20px}
+  .hero-cta{gap:10px}
+  .hero-cta .btn{padding:12px 14px;font-size:13px}
+  .signal-field{display:none}
+  .metric{flex:1 1 115px}
+  .section-head{margin-bottom:32px}
 }
 @media(prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .trace{stroke-dashoffset:0}.detect{opacity:1}.reveal{opacity:1;transform:none}
+  .trace{stroke-dashoffset:0}.detect{opacity:1}
 }
 </style>
 </head>
@@ -245,12 +226,11 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 <nav id="nav">
   <div class="nav-inner">
     <a class="brand" href="#top"><span class="dot"></span><b>Yash Yadav</b></a>
-    <button class="nav-toggle" id="navToggle">menu</button>
+    <button class="nav-toggle" id="navToggle" aria-controls="navLinks" aria-expanded="false">Menu</button>
     <div class="nav-links" id="navLinks">
-      <a href="#method">Method</a>
-      <a href="#work">Work</a>
-      <a href="#research">Research</a>
-      <a href="#toolkit">Toolkit</a>
+      <a href="#top">Profile</a>
+      <a href="#work">Projects</a>
+      <a href="https://github.com/Y-ash-Y" target="_blank" rel="noopener">GitHub ↗</a>
       <a class="nav-cta" href="#contact">Get in touch</a>
     </div>
   </div>
@@ -261,7 +241,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   <div class="signal-field" aria-hidden="true">
     <svg viewBox="0 0 760 300" preserveAspectRatio="xMidYMid meet">
       <line class="threshold" x1="0" y1="120" x2="760" y2="120"></line>
-      <text class="thresh-label" x="6" y="112">THRESHOLD · α = 0.01</text>
+      <text class="thresh-label" x="6" y="112">THRESHOLD</text>
       <path class="trace" d="M0,210 L30,205 L48,214 L70,200 L92,212 L116,203 L140,215 L168,205 L196,213 L224,206 L252,214 L280,204 L308,212 L330,208 L352,214 L372,206 L392,150 L404,70 L416,150 L430,206 L452,213 L478,205 L506,214 L534,204 L562,213 L590,206 L618,213 L646,205 L674,213 L702,206 L730,212 L760,207"></path>
       <circle class="detect-ring" cx="404" cy="70" r="4"></circle>
       <circle class="detect" cx="404" cy="70" r="4.5"></circle>
@@ -270,244 +250,197 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
   <div class="wrap">
     <span class="eyebrow">AI / ML · Detection Systems · IIT Kanpur</span>
     <h1>I build detection systems that know <span class="hl">when to raise the alarm.</span></h1>
-    <p class="lede">Physics undergrad at IIT Kanpur working on <b>calibrated anomaly detection</b> — across security, vision, finance, and quantum channels. The common thread is the hard part: deciding when a signal is real without drowning in false alarms.</p>
+    <p class="lede">I’m Yash, a <b>Physics graduate from IIT Kanpur</b>. I’m interested in how a model distinguishes a real signal from noise, whether the signal is a trace of AI generation in a photograph or a change in a quantum channel.</p>
     <div class="hero-cta">
-      <a class="btn btn-primary" href="#work">See the work →</a>
+      <a class="btn btn-primary" href="#work">Explore six projects ↓</a>
       <a class="btn btn-ghost" href="#contact">Get in touch</a>
     </div>
     <div class="hero-meta">
-      <span><b>Focus</b> &nbsp;Anomaly detection · UEBA · RAG/LLM</span>
-      <span><b>Method</b> &nbsp;Neyman–Pearson · FDR calibration</span>
+      <span><b>Focus</b> &nbsp;Computer vision · Statistical modelling</span>
+      <span><b>Tools</b> &nbsp;Python · React · Solidity</span>
       <span><b>Grad</b> &nbsp;2026</span>
     </div>
   </div>
 </header>
 
-<section class="section throughline" id="method">
+<main>
+<section class="section" id="work" aria-labelledby="projects-title">
   <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">The through-line</span>
-      <h2>One method, four domains.</h2>
-    </div>
-    <p class="tl-statement reveal">Whether it's an insider moving through a network, an AI-generated image, a statistical-arbitrage pair quietly breaking, or an eavesdropper on a quantum channel — the problem underneath is the same. You have to decide when a signal is real <span class="hl">without flooding the analyst with false alarms.</span> I keep arriving at the same tool — Neyman–Pearson and false-discovery-rate calibration — and proving it transfers.</p>
-    <div class="tl-domains reveal">
-      <div class="tl-domain">
-        <div class="d-label">Security</div>
-        <div class="d-method">Neyman–Pearson</div>
-        <div class="d-desc">Insider-threat detection at a fixed false-positive budget.</div>
-      </div>
-      <div class="tl-domain">
-        <div class="d-label">Vision</div>
-        <div class="d-method">Split-conformal</div>
-        <div class="d-desc">AI-image detection with a finite-sample alarm guarantee.</div>
-      </div>
-      <div class="tl-domain">
-        <div class="d-label">Finance</div>
-        <div class="d-method">FDR control</div>
-        <div class="d-desc">Pairs screened under Benjamini–Hochberg, honestly held out.</div>
-      </div>
-      <div class="tl-domain">
-        <div class="d-label">Quantum</div>
-        <div class="d-method">Coverage tests</div>
-        <div class="d-desc">Eavesdroppers caught below the standard error threshold.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="work">
-  <div class="wrap">
-    <div class="section-head reveal">
+    <div class="section-head">
       <span class="eyebrow">Selected work</span>
-      <h2>Projects, in detail.</h2>
-      <p>Each one is tagged with the false-alarm control method it relies on — the discipline that connects them.</p>
+      <h2 id="projects-title">Six projects from my time at IIT Kanpur.</h2>
+    </div>
+    <div class="project-index">
+      <a class="tl-domain" href="#pmsa">
+        <div class="d-label">01 · Computer vision</div>
+        <div class="d-method">PMSA</div>
+        <div class="d-desc">Detecting AI-generated images</div>
+      </a>
+      <a class="tl-domain" href="#votechain">
+        <div class="d-label">02 · Software engineering</div>
+        <div class="d-method">VoteChain</div>
+        <div class="d-desc">Running an election in a browser</div>
+      </a>
+      <a class="tl-domain" href="#isro">
+        <div class="d-label">03 · Space science</div>
+        <div class="d-method">ISRO · Chandrayaan-2</div>
+        <div class="d-desc">Mapping elements on the Moon</div>
+      </a>
+      <a class="tl-domain" href="#bb84">
+        <div class="d-label">04 · Quantum research</div>
+        <div class="d-method">BB84</div>
+        <div class="d-desc">Monitoring a quantum channel</div>
+      </a>
+      <a class="tl-domain" href="#statarb">
+        <div class="d-label">05 · Quantitative finance</div>
+        <div class="d-method">StatArb</div>
+        <div class="d-desc">Testing pairs trading after costs</div>
+      </a>
+      <a class="tl-domain" href="#business">
+        <div class="d-label">06 · Forecasting</div>
+        <div class="d-method">Business performance</div>
+        <div class="d-desc">Forecasting weekly retail demand</div>
+      </a>
     </div>
 
-    <!-- LABAD -->
-    <article class="project reveal">
+    <article class="project" id="pmsa" aria-labelledby="pmsa-title">
       <div class="p-meta">
-        <div class="p-domain">Security · UEBA</div>
-        <div class="control-chip"><span class="cc-key">False-alarm control</span><span class="cc-val">Neyman–Pearson @ 1% FPR</span></div>
+        <div class="p-domain">01 · Computer vision</div>
+        <div class="control-chip"><span class="cc-key">V1 benchmark</span><span class="cc-val">Chameleon</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">0.87</div><div class="m-lab">user-level AUC</div></div>
-          <div class="metric"><div class="m-num">100%</div><div class="m-lab">Precision@10 on the alert queue</div></div>
-          <div class="metric"><div class="m-num">3 days</div><div class="m-lab">median onset-localization error</div></div>
+          <div class="metric"><div class="m-num">0.911</div><div class="m-lab">Mean ROC AUC across three seeds</div></div>
+          <div class="metric"><div class="m-num">8.3%</div><div class="m-lab">False alarm rate on Chameleon</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>LABAD — insider-threat detection that localizes the onset</h3>
-        <p class="p-thesis">Most UEBA systems answer "is this user anomalous?" LABAD answers the question an analyst actually asks: <em>when did the compromise begin?</em></p>
-        <p>I trained a BiLSTM autoencoder on benign behavior from the CERT r4.2 dataset — 16 GB of logon, device, file, email, and web activity — so that malicious sequences reconstruct poorly and stand out. A <span class="em">Neyman–Pearson rule</span> pins the alert threshold to a fixed 1% false-positive budget, the constraint a real security operations center lives under.</p>
-        <p>The core contribution is onset localization. A from-scratch <span class="em">Bayesian Online Changepoint Detector</span> treats each user's behavior as a dynamical system and flags the exact moment its statistical regime shifts — a behavioral bifurcation. For the highest-risk users, an air-gapped local LLM writes the analyst report, grounded by retrieval over 714 MITRE ATT&CK techniques so it can't hallucinate the threat model.</p>
-        <div class="honest"><b>What didn't work</b> Gradual insiders remain unsolved. I report it plainly — CUSUM and critical-slowing-down detectors fail here, and I trace the failure to signal dilution in the scalar score, not to the algorithm.</div>
-        <div class="tech"><span>PyTorch</span><span>BiLSTM Autoencoder</span><span>BOCPD</span><span>FAISS</span><span>Ollama · Llama 3.1</span><span>Docker</span><span>MLflow</span><span>GitHub Actions</span></div>
+        <h3 id="pmsa-title">PMSA · AI image detection</h3>
+        <p class="p-thesis">What happens to an image detector when someone <em>resizes a photo or takes a screenshot?</em></p>
+        <p>I combined SigLIP image embeddings with 66 features that measure colour, frequency and noise. The deployed detector caught 64.7% of AI images on Chameleon. A threshold set for 5% false alarms on calibration data flagged 8.3% of real images on this benchmark.</p>
+        <p>In a separate study, I compared two SigLIP 2 models on 28,414 images. Training with edits cut false alarms on a resized JPEG subset from 16.41% to 5.99%. Detection also fell, from 66.93% to 60.68%. The demo still runs V1.</p>
+        <div class="tech"><span>Python</span><span>SigLIP</span><span>scikit-learn</span><span>Gradio</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/AI-Detection-" target="_blank" rel="noopener" aria-label="View on GitHub · PMSA">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a href="https://huggingface.co/spaces/Xcalivier/ai-generated-detector" target="_blank" rel="noopener" aria-label="Try the detector · PMSA">Try the detector <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
 
-    <!-- PMSA -->
-    <article class="project reveal">
+    <article class="project" id="votechain" aria-labelledby="votechain-title">
       <div class="p-meta">
-        <div class="p-domain">Vision · Forensics</div>
-        <div class="control-chip"><span class="cc-key">False-alarm control</span><span class="cc-val">Split-conformal N–P</span></div>
+        <div class="p-domain">02 · Software engineering</div>
+        <div class="control-chip"><span class="cc-key">Contract design</span><span class="cc-val">Commit–reveal</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">0.90</div><div class="m-lab">AUC, in-the-wild Chameleon</div></div>
-          <div class="metric"><div class="m-num">+0.05</div><div class="m-lab">AUC from the forensic stream</div></div>
-          <div class="metric"><div class="m-num">83–91%</div><div class="m-lab">few-shot detection @ 1% FPR</div></div>
+          <div class="metric"><div class="m-num">2 modes</div><div class="m-lab">Public voting or commit–reveal</div></div>
+          <div class="metric"><div class="m-num">2 roles</div><div class="m-lab">Admin and voter in the sandbox</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>PMSA — a calibrated, explainable AI-image detector</h3>
-        <p class="p-thesis">In-the-wild AI-image detection is unsolved — so I built one that's <em>honest about it</em> and stays reliable under shift.</p>
-        <p>The detector fuses a frozen SigLIP backbone with a 66-dimensional forensic stream I hand-designed from the documented failure modes of modern generators: spectral over-smoothing, non-physical color shifts, and the absence of real camera-sensor noise. The decision rule is <span class="em">split-conformal Neyman–Pearson</span>, which gives a finite-sample guarantee on the false-alarm rate rather than a vibe.</p>
-        <p>Evaluated on the Chameleon benchmark — where many published detectors collapse to chance — it reaches 0.90 AUC, and the forensic stream contributes a real, measurable +0.05. For brand-new 2025–26 generators it adapts from 25–50 labels instead of pretending to generalize zero-shot, recovering to 83–91% detection while holding the false-alarm rate at target. It's deployed as a public, interactive demo with per-stream explanations.</p>
-        <div class="tech"><span>SigLIP</span><span>Conformal Prediction</span><span>DCT / PRNU forensics</span><span>scikit-learn</span></div>
+        <h3 id="votechain-title">VoteChain · Ethereum voting</h3>
+        <p class="p-thesis">Run an election from registration to tally in your browser. <em>No wallet or test funds required.</em></p>
+        <p>I built a React interface and Solidity contracts that enforce voter eligibility, lock the candidate list and check election deadlines. In a commit–reveal election, voters submit a commitment first. Only ballots revealed with the matching secret count.</p>
+        <p>The sandbox runs the compiled contract in a local Ethereum virtual machine. Switch roles, advance the clock and inspect the tally. Reloading starts a fresh election.</p>
+        <div class="tech"><span>Solidity</span><span>React</span><span>ethers.js</span><span>Hardhat</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/DecentralizedVotingSystem" target="_blank" rel="noopener" aria-label="View on GitHub · VoteChain">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a href="https://y-ash-y.github.io/DecentralizedVotingSystem/" target="_blank" rel="noopener" aria-label="Run the sandbox · VoteChain">Run the sandbox <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
 
-    <!-- StatArb -->
-    <article class="project reveal">
+    <article class="project" id="isro" aria-labelledby="isro-title">
       <div class="p-meta">
-        <div class="p-domain">Finance · Quant</div>
-        <div class="control-chip"><span class="cc-key">False-discovery control</span><span class="cc-val">Benjamini–Hochberg FDR</span></div>
+        <div class="p-domain">03 · Space science</div>
+        <div class="control-chip"><span class="cc-key">Team project</span><span class="cc-val">Inter IIT Tech Meet 13.0</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">242</div><div class="m-lab">pairs screened, FDR-controlled</div></div>
-          <div class="metric"><div class="m-num">−0.44→+0.09</div><div class="m-lab">Sharpe, after the kill-switch</div></div>
-          <div class="metric"><div class="m-num">~5 bps</div><div class="m-lab">per-leg cost break-even</div></div>
+          <div class="metric"><div class="m-num">5 years</div><div class="m-lab">CLASS X-ray observations</div></div>
+          <div class="metric"><div class="m-num">3.125 km</div><div class="m-lab">Grid spacing for the main maps</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>Statistical arbitrage, evaluated honestly</h3>
-        <p class="p-thesis">I took a backtest reporting <em>Sharpe 4.40 with 0% drawdown</em>, proved it was fiction, and followed the evidence to the real answer.</p>
-        <p>I rebuilt a naive pairs-trading pipeline to a standard that survives scrutiny: causal rolling-OLS and Kalman hedge ratios, trailing-window signals, daily mark-to-market, and a sector-structured screen with <span class="em">false-discovery-rate control</span> over 242 pairs against a true out-of-sample holdout. The honest verdict was no out-of-sample edge — and I diagnosed exactly why: every selected pair decointegrated across the 2022 regime shift.</p>
-        <p>Acting on that diagnosis, an adaptive walk-forward engine with a decointegration kill-switch turns a −0.44 Sharpe into +0.09. A structural-ETF study then isolates the real binding constraint — execution cost, not signal sophistication — and locates the break-even at roughly 5 basis points per leg. The deliverable is a methodology where every number is defensible.</p>
-        <div class="tech"><span>Python</span><span>statsmodels</span><span>Kalman Filter</span><span>Engle–Granger</span><span>Block bootstrap</span></div>
+        <h3 id="isro-title">Mapping the Moon with Chandrayaan-2</h3>
+        <p class="p-thesis">Can X-ray spectra distinguish the Moon’s <em>volcanic plains from its highlands?</em></p>
+        <p>For ISRO’s problem at the Inter IIT Tech Meet, our IIT Kanpur team combined overlapping orbital observations. We estimated background radiation and fitted emission lines to map elemental ratios. Magnesium relative to silicon was generally higher in the plains. Aluminium relative to silicon was higher in the highlands.</p>
+        <p>We also explored a finer grid with 1.25 km spacing. The instrument footprint spans 12.5 km on each side, so the detail we could resolve depended on the overlap between passes.</p>
+        <div class="tech"><span>Python</span><span>FITS</span><span>Spectral fitting</span><span>Lunar mapping</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/ISRO_LUNAR_MISSION" target="_blank" rel="noopener" aria-label="View on GitHub · ISRO · Chandrayaan-2">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Y-ash-Y/ISRO_LUNAR_MISSION/blob/main/ISRO_ENDTERM.pdf" target="_blank" rel="noopener" aria-label="Read the team report · ISRO · Chandrayaan-2">Read the team report <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
 
-    <!-- VoteChain -->
-    <article class="project reveal">
+    <article class="project" id="bb84" aria-labelledby="bb84-title">
       <div class="p-meta">
-        <div class="p-domain">Systems · Blockchain</div>
-        <div class="control-chip"><span class="cc-key">Integrity guarantee</span><span class="cc-val">On-chain commit–reveal</span></div>
+        <div class="p-domain">04 · Quantum research</div>
+        <div class="control-chip"><span class="cc-key">Study design</span><span class="cc-val">Simulated BB84 sessions</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">48</div><div class="m-lab">Hardhat test cases passing</div></div>
-          <div class="metric"><div class="m-num">Live</div><div class="m-lab">deployed on Sepolia testnet</div></div>
+          <div class="metric"><div class="m-num">29,500</div><div class="m-lab">Sessions in the fixed-policy study</div></div>
+          <div class="metric"><div class="m-num">6,000</div><div class="m-lab">Emissions per session</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>VoteChain — decentralized voting on Ethereum</h3>
-        <p class="p-thesis">A voting system where the count <em>can't be tampered with after submission</em>, and an auditor only needs to read the chain.</p>
-        <p>A full-stack dApp built on an immutable Solidity contract: role-based access control separating super-admin, election-admin, and voter, plus a genuine on-chain <span class="em">commit–reveal</span> scheme so ballots are cryptographic commitments until a separate reveal phase. The React frontend reads everything gas-free from event logs — no backend server, no trusted intermediary. It's validated by a 48-case Hardhat suite and deployed live on Sepolia.</p>
-        <p>It also documents a real security-engineering moment: a deployer private key accidentally committed to git, then a complete incident response — rotate the credentials, rewrite history to purge the secret from every commit, and fix the ignore rules. Key management is part of a voting system's security boundary, and the repo treats it that way.</p>
-        <div class="tech"><span>Solidity 0.8</span><span>Hardhat</span><span>React + Vite</span><span>Ethers.js v6</span><span>keccak256</span></div>
-        <div class="p-links"><a href="https://sepolia.etherscan.io/address/0xBD29A19DBD25bD4d97C09b65862CB7061A9b3011" target="_blank" rel="noopener">Live contract on Etherscan <span class="arr">↗</span></a></div>
+        <h3 id="bb84-title">BB84 · Detecting changes in a quantum channel</h3>
+        <p class="p-thesis">Which measurements can distinguish <em>eavesdropping from ordinary channel noise?</em></p>
+        <p>I simulated BB84 key exchange and compared statistical tests with a random forest. The monitors saw only information that the communicating parties could disclose publicly.</p>
+        <p>Across five seeds, the calibrated bit error rate detected 59.8% of weak intercept–resend cases. In the medium photon-number-splitting simulation, it detected only 5.4%, while the decoy gain ratio caught 29.0%. The methods had slightly different false alarm rates.</p>
+        <div class="tech"><span>Python</span><span>Quantum key distribution</span><span>Statistical testing</span><span>Random forest</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/Quantum_research" target="_blank" rel="noopener" aria-label="View on GitHub · BB84">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+          <a href="https://github.com/Y-ash-Y/Quantum_research/blob/main/final_report.pdf" target="_blank" rel="noopener" aria-label="Read the research report · BB84">Read the research report <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
 
-    <!-- Inter-IIT -->
-    <article class="project reveal">
+    <article class="project" id="statarb" aria-labelledby="statarb-title">
       <div class="p-meta">
-        <div class="p-domain">Space · Signal processing</div>
-        <div class="control-chip"><span class="cc-key">Reliability</span><span class="cc-val">Per-pixel SEM uncertainty</span></div>
+        <div class="p-domain">05 · Quantitative finance</div>
+        <div class="control-chip"><span class="cc-key">Evaluation</span><span class="cc-val">Walk-forward backtest</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">6 / 23</div><div class="m-lab">place, Inter-IIT Tech Meet 13.0</div></div>
-          <div class="metric"><div class="m-num">12.5→1.25 km</div><div class="m-lab">spatial resolution achieved</div></div>
+          <div class="metric"><div class="m-num">12 of 12</div><div class="m-lab">Selected stock pairs lost cointegration</div></div>
+          <div class="metric"><div class="m-num">≈5 bps</div><div class="m-lab">Estimated break-even cost per ETF leg</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>High-resolution elemental mapping of the Moon</h3>
-        <p class="p-thesis">Turning five years of raw X-ray spectra from Chandrayaan-2 into <em>kilometer-scale maps</em> of the lunar surface.</p>
-        <p>An end-to-end pipeline over the CLASS instrument's data: detecting orbits from the periodicity of the solar angle, subtracting galactic-cosmic-ray and geotail background, and fitting every spectrum with a multi-Gaussian-plus-power-law model to recover true elemental ratios. Overlapping orbital tracks are exploited to push spatial resolution from 12.5 km down to 1.25 km, with <span class="em">standard-error-of-the-mean uncertainty</span> attached to each pixel so the maps say where they can be trusted.</p>
-        <p>Built for ISRO's problem statement at Inter-IIT Tech Meet 13.0, where the team placed 6th out of 23 IITs.</p>
-        <div class="tech"><span>Python</span><span>FITS</span><span>Spectral fitting</span><span>find_peaks</span><span>LROC basemap</span></div>
+        <h3 id="statarb-title">StatArb · When trading pairs break down</h3>
+        <p class="p-thesis">Would a relationship between two prices <em>survive a change in the market?</em></p>
+        <p>I rebuilt a pairs-trading backtest so every trade used only information available at that point. All 12 selected stock pairs lost their historical relationship across the 2022 market shift. Rechecking the pairs over time reduced losses but left little evidence of a durable edge.</p>
+        <p>In a separate ETF study, the strategy’s Sharpe ratio fell from +0.28 before costs to −0.32 at 10 basis points per leg. Execution costs changed the conclusion.</p>
+        <div class="tech"><span>Python</span><span>statsmodels</span><span>Kalman filtering</span><span>Block bootstrap</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/StatArb" target="_blank" rel="noopener" aria-label="View on GitHub · StatArb">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
 
-    <!-- Business Analytics -->
-    <article class="project reveal">
+    <article class="project" id="business" aria-labelledby="business-title">
       <div class="p-meta">
-        <div class="p-domain">Forecasting · Analytics</div>
-        <div class="control-chip"><span class="cc-key">Validation</span><span class="cc-val">Chronological holdout</span></div>
+        <div class="p-domain">06 · Forecasting</div>
+        <div class="control-chip"><span class="cc-key">Validation</span><span class="cc-val">Time-ordered forecasts</span></div>
         <div class="p-metrics">
-          <div class="metric"><div class="m-num">4.80%</div><div class="m-lab">MAPE, best model (Prophet)</div></div>
-          <div class="metric"><div class="m-num">5</div><div class="m-lab">models benchmarked head-to-head</div></div>
+          <div class="metric"><div class="m-num">143 weeks</div><div class="m-lab">Retail sales history</div></div>
+          <div class="metric"><div class="m-num">3.58%</div><div class="m-lab">Prophet error on a 29-week holdout (MAPE)</div></div>
         </div>
       </div>
       <div class="p-body">
-        <h3>Retail demand forecasting</h3>
-        <p class="p-thesis">Clean the data, infer what's hidden, forecast the season — and let <em>the simplest honest model win.</em></p>
-        <p>I cleaned 2+ years of weekly multi-retailer sales — including reconstructing a 124-week reporting outage with leakage-safe, per-group imputation — then inferred the hidden department identities from their demand signatures (a sharp August peak is back-to-school stationery; a +75% holiday lift is furniture). Five forecasting models were benchmarked, and Prophet won at 4.80% MAPE.</p>
-        <p>The most useful result was a cautionary one: the most heavily-parameterized model, SARIMA, lost to a one-line naive baseline — a clean reminder that added complexity guarantees nothing.</p>
-        <div class="tech"><span>Python</span><span>Prophet</span><span>SARIMA</span><span>statsmodels</span></div>
+        <h3 id="business-title">Analyzing Business Performance · Retail demand</h3>
+        <p class="p-thesis">The best model over 29 weeks <em>underestimated Thanksgiving sales by 30.5%.</em></p>
+        <p>I compared store performance, inferred department names from seasonal sales patterns and benchmarked six forecasting methods on anonymised retail data.</p>
+        <p>Prophet had the lowest mean absolute percentage error on the 29-week holdout. In a separate nine-week holiday test, using the same week from the previous year worked better. Its mean absolute percentage error was 7.03%, compared with 16.35% for Prophet.</p>
+        <div class="tech"><span>Python</span><span>Prophet</span><span>SARIMA</span><span>Time series</span></div>
+        <div class="p-links">
+          <a href="https://github.com/Y-ash-Y/Analyzing-Business-Performance" target="_blank" rel="noopener" aria-label="View on GitHub · Business performance">View on GitHub <span class="arr" aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </article>
-
   </div>
 </section>
-
-<section class="section research" id="research">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Research &amp; competitions</span>
-      <h2>Beyond the core portfolio.</h2>
-    </div>
-    <div class="rc-grid">
-      <div class="rc reveal">
-        <div class="rc-top"><span class="rc-tag">Quantum · Research</span><span class="rc-status done">Research Scholars Day 2026</span></div>
-        <h3>Catching eavesdroppers below the QBER threshold</h3>
-        <p>The standard BB84 security check is a single number. I built a theory-validated decoy-state simulator showing it's blind to attacks engineered to sit beneath it — the operational test catches 0.8% of them, ML on richer channel statistics catches 87% (AUC 0.96). The decisive case: a gain-matched photon-number-splitting attack, invisible to QBER (AUC 0.51), detected perfectly (AUC 1.00) through the decoy/signal gain ratio — exactly what decoy-state theory predicts. Includes honest negatives on where a quantum kernel helps (it doesn't).</p>
-        <div class="tech"><span>Qiskit Aer</span><span>scikit-learn</span><span>1D-CNN</span><span>Quantum-kernel SVM</span></div>
-      </div>
-      <div class="rc reveal">
-        <div class="rc-top"><span class="rc-tag">AI Security · Hackathon</span><span class="rc-status">In progress · ~Sep 2026</span></div>
-        <h3>AI agent security: multi-step tool attacks</h3>
-        <p>An OpenAI / IEEE competition on red-teaming tool-using LLM agents. I reverse-engineered the scoring SDK to map predicate hit-rates against real target models, then built an attacker harness for multi-step prompt-injection and tool-misuse exploits. A direct continuation of the detection-and-adversary thinking that runs through everything else here.</p>
-        <div class="tech"><span>Agentic red-teaming</span><span>LLM tool-use</span><span>Prompt injection</span></div>
-      </div>
-      <div class="rc reveal">
-        <div class="rc-top"><span class="rc-tag">Game AI · Competition</span><span class="rc-status done">Top 20</span></div>
-        <h3>IIT Pokerbots 2026</h3>
-        <p>A Monte Carlo poker agent with equity estimation and a bet-sizing strategy, built for the inter-collegiate Pokerbots competition. Decision-making under uncertainty, scored against live opponents — top-20 finish.</p>
-        <div class="tech"><span>Monte Carlo</span><span>Game theory</span><span>Python</span></div>
-      </div>
-      <div class="rc reveal">
-        <div class="rc-top"><span class="rc-tag">Foundations</span><span class="rc-status done">Ongoing</span></div>
-        <h3>The discipline underneath</h3>
-        <p>CLRS-grounded DSA (300+ LeetCode problems across every major pattern), cryptography internals (AES, RSA, SHA-256 from scratch, TLS 1.3), and system-design study. The unglamorous base layer that lets the detection work stand up in an interview and in production.</p>
-        <div class="tech"><span>DSA · C++</span><span>Cryptography</span><span>System design</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section" id="toolkit">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <span class="eyebrow">Toolkit</span>
-      <h2>What I build with.</h2>
-    </div>
-    <div class="toolkit-grid reveal">
-      <div class="tk">
-        <h4>Languages</h4>
-        <ul><li>Python</li><li>C / C++</li><li>SQL</li><li>JavaScript</li><li>Solidity</li></ul>
-      </div>
-      <div class="tk">
-        <h4>ML &amp; MLOps</h4>
-        <ul><li>PyTorch · Transformers</li><li>RAG / FAISS · LLMs</li><li>Conformal · Neyman–Pearson</li><li>Docker · MLflow · CI/CD</li><li>Anomaly detection · UEBA</li></ul>
-      </div>
-      <div class="tk">
-        <h4>Domains</h4>
-        <ul><li>Security analytics</li><li>Quantitative finance</li><li>Computer vision forensics</li><li>Quantum information</li><li>Time-series forecasting</li></ul>
-      </div>
-    </div>
-  </div>
-</section>
+</main>
 
 <section class="section contact" id="contact">
   <div class="wrap">
     <span class="eyebrow" style="justify-content:center">Open to roles &amp; collaboration</span>
     <h2 style="margin-top:22px">Let's build something that <span class="hl">detects what matters.</span></h2>
-    <p>I'm looking for AI/ML engineering and research roles — especially in security and detection. If that's your world, I'd love to talk.</p>
+    <p>I’m open to software engineering and machine learning roles. If one of these projects caught your eye, I’d love to hear from you.</p>
     <div class="contact-links">
       <a class="btn btn-primary" href="mailto:yashyadav1301@gmail.com">Email me →</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/in/yash-yadav-068241263" target="_blank" rel="noopener">LinkedIn</a>
@@ -519,7 +452,7 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 <footer>
   <div class="wrap footer-inner">
     <span>Yash Yadav · IIT Kanpur · 2026</span>
-    <span>Designed around the signal, not the noise.</span>
+    <a href="#top">Back to top ↑</a>
   </div>
 </footer>
 
@@ -532,19 +465,15 @@ footer{border-top:1px solid var(--border);padding:36px 0;color:var(--faint);font
 
   // mobile menu
   var toggle=document.getElementById('navToggle'),links=document.getElementById('navLinks');
-  toggle.addEventListener('click',function(){links.classList.toggle('open');});
-  links.addEventListener('click',function(e){if(e.target.tagName==='A')links.classList.remove('open');});
-
-  // scroll reveal
-  var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if('IntersectionObserver' in window && !reduce){
-    var io=new IntersectionObserver(function(entries){
-      entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});
-    },{threshold:0.12,rootMargin:'0px 0px -8% 0px'});
-    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
-  } else {
-    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  function setMenu(open){
+    links.classList.toggle('open',open);
+    toggle.setAttribute('aria-expanded',String(open));
   }
+  toggle.addEventListener('click',function(){setMenu(!links.classList.contains('open'));});
+  links.addEventListener('click',function(e){if(e.target.closest('a'))setMenu(false);});
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape' && links.classList.contains('open')){setMenu(false);toggle.focus();}
+  });
 })();
 </script>
 </body>
